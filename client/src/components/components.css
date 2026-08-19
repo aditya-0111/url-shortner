@@ -1,0 +1,239 @@
+/* ---------- Form ---------- */
+.url-form {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 1px 2px rgba(22, 32, 42, 0.04);
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: var(--font-mono);
+  color: var(--ink);
+  background: #fbfcfd;
+}
+
+.input-row input:focus {
+  outline: 2px solid var(--teal);
+  outline-offset: 1px;
+}
+
+.input-row button {
+  padding: 0 22px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #2a1a05;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.15s ease;
+  white-space: nowrap;
+}
+
+.input-row button:hover:not(:disabled) {
+  background: #c67d1f;
+}
+
+.input-row button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.input-row button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.advanced-toggle {
+  margin-top: 12px;
+  background: none;
+  border: none;
+  color: var(--teal);
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+  font-family: var(--font-mono);
+}
+
+.advanced-row {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.advanced-row label {
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.advanced-row input {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.error-text {
+  color: var(--danger);
+  font-size: 13px;
+  margin: 12px 0 0;
+}
+
+/* ---------- Ticket ---------- */
+.ticket {
+  width: 100%;
+  margin-top: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  animation: ticket-in 0.35s ease;
+}
+
+@keyframes ticket-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ticket-perforation {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 8px 0 0;
+  background: linear-gradient(to bottom, var(--teal) 0%, var(--teal) 6px, transparent 6px);
+}
+
+.ticket-perforation span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bg);
+  margin-top: -4px;
+}
+
+.ticket-body {
+  padding: 22px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ticket-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+
+.ticket-code {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.ticket-code:hover {
+  color: var(--teal);
+}
+
+.ticket-original {
+  font-size: 13px;
+  color: var(--ink-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copy-btn {
+  align-self: flex-start;
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fbfcfd;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.copy-btn:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+/* ---------- History ---------- */
+.history {
+  width: 100%;
+  margin-top: 28px;
+}
+
+.history-label {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--ink-soft);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.history ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.history li a {
+  font-family: var(--font-mono);
+  color: var(--ink);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.history li a:hover {
+  color: var(--teal);
+}
+
+.history-original {
+  color: var(--ink-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  direction: rtl;
+  text-align: left;
+}

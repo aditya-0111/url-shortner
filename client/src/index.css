@@ -1,0 +1,57 @@
+:root {
+  --bg: #eef1f5;
+  --surface: #ffffff;
+  --ink: #16202a;
+  --ink-soft: #4a5866;
+  --accent: #d98c2b;
+  --accent-ink: #7a4a12;
+  --teal: #2e7d6b;
+  --line: #ccd4dc;
+  --danger: #b3432b;
+
+  --font-display: "IBM Plex Sans", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  background-image: radial-gradient(circle, #d9e0e6 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--ink);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 20px 80px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: var(--teal);
+}
